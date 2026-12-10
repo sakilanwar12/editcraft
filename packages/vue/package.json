@@ -1,0 +1,42 @@
+{
+  "name": "@unieditor/vue",
+  "version": "0.1.0",
+  "description": "Vue 3 integration for UniEditor (Nuxt compatible)",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tiptap/core": "^3.35.2",
+    "@tiptap/vue-3": "^3.35.2",
+    "@unieditor/core": "workspace:^",
+    "@unieditor/renderer": "workspace:^"
+  },
+  "peerDependencies": {
+    "@unieditor/styles": "workspace:^",
+    "vue": ">=3.3.0"
+  },
+  "peerDependenciesMeta": {
+    "@unieditor/styles": { "optional": true }
+  },
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3",
+    "vue": "^3.5.24"
+  },
+  "publishConfig": { "access": "public" }
+}

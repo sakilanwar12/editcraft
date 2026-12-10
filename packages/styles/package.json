@@ -1,0 +1,20 @@
+{
+  "name": "@unieditor/styles",
+  "version": "0.1.0",
+  "description": "Themes and styles for UniEditor",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": ["*.css"],
+  "exports": {
+    ".": "./src/index.css",
+    "./editor.css": "./src/index.css",
+    "./themes/light.css": "./src/themes/light.css",
+    "./themes/dark.css": "./src/themes/dark.css",
+    "./package.json": "./package.json"
+  },
+  "files": ["src"],
+  "scripts": {
+    "build": "node -e \"console.log('styles are shipped as source CSS')\"",
+    "typecheck": "node -e \"console.log('no ts')\""
+  }
+}

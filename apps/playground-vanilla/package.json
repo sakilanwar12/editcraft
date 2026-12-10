@@ -1,0 +1,20 @@
+{
+  "name": "@unieditor/playground-vanilla",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@unieditor/core": "workspace:*",
+    "@unieditor/extensions": "workspace:*",
+    "@unieditor/renderer": "workspace:*",
+    "@unieditor/styles": "workspace:*"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}

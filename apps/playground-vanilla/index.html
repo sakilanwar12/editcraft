@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UniEditor — Vanilla playground</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">@unieditor/core</p>
+        <h1>Vanilla playground</h1>
+        <p class="lede">One engine, no framework. Try the slash menu (<kbd>/</kbd>), select text for the bubble menu, or drag blocks by the gutter handle.</p>
+      </div>
+      <div class="header-actions">
+        <button id="preview-toggle" class="btn" aria-expanded="false" aria-controls="preview-panel">
+          Show preview
+        </button>
+        <button id="theme" class="btn">Dark theme</button>
+        <button id="readonly" class="btn">Read-only</button>
+        <button id="save" class="btn btn-primary">Save</button>
+      </div>
+    </header>
+
+    <main class="layout is-collapsed">
+      <section class="editor-panel">
+        <div id="editor"></div>
+        <p class="hint">Tip: type <code>/table</code>, <code>/callout</code> or <code>/image</code>.</p>
+      </section>
+      <aside id="preview-panel" class="preview-panel">
+        <div class="preview-tabs">
+          <button class="tab is-active" data-tab="json">JSON</button>
+          <button class="tab" data-tab="html">HTML</button>
+          <button class="tab" data-tab="markdown">Markdown</button>
+          <button class="tab" data-tab="render">Read-only</button>
+          <button id="preview-close" class="preview-close" type="button" aria-label="Hide preview">×</button>
+        </div>
+        <pre id="output" class="output"></pre>
+        <div id="rendered" class="rendered" hidden></div>
+      </aside>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

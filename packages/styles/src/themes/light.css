@@ -1,0 +1,35 @@
+:root,
+[data-theme='light'] {
+  --ue-font: 'Open Sans', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif;
+  --ue-font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+  --ue-bg: #ffffff;
+  --ue-bg-subtle: #f8f9fb;
+  --ue-fg: #1f2328;
+  --ue-fg-muted: #646b76;
+  --ue-fg-faint: #9aa1ab;
+  --ue-border: #e6e8eb;
+  --ue-border-strong: #cfd4da;
+  --ue-hover: #f1f3f5;
+  --ue-active: #e8eaee;
+  --ue-primary: #2563eb;
+  --ue-primary-soft: #e8efff;
+  --ue-primary-contrast: #ffffff;
+  --ue-code-bg: #f6f8fa;
+  --ue-code-fg: #24292f;
+  --ue-selection: rgba(37, 99, 235, 0.18);
+  --ue-highlight: #fde68a;
+  --ue-danger: #dc2626;
+  --ue-success: #16a34a;
+  --ue-warning: #d97706;
+  --ue-info: #2563eb;
+  --ue-radius: 8px;
+  --ue-radius-sm: 5px;
+  --ue-shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --ue-shadow: 0 12px 32px -8px rgba(16, 24, 40, 0.18), 0 2px 6px rgba(16, 24, 40, 0.08);
+  --ue-width: 100%;
+  --ue-min-height: 260px;
+  --ue-max-height: none;
+  --ue-overlay: rgba(15, 23, 42, 0.32);
+  --ue-slash-width: 290px;
+  --ue-slash-max-height: 340px;
+}

@@ -1,0 +1,3 @@
+/* Optional KaTeX stylesheet for math blocks. Import once in your app:
+   import '@unieditor/extensions/katex.css'; */
+@import 'katex/dist/katex.min.css';

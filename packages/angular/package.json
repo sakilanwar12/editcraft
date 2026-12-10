@@ -1,0 +1,50 @@
+{
+  "name": "@unieditor/angular",
+  "version": "0.1.0",
+  "description": "Angular 17+ integration for UniEditor (standalone components, signals, ControlValueAccessor)",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/fesm2022/unieditor-angular.mjs",
+  "module": "./dist/fesm2022/unieditor-angular.mjs",
+  "types": "./dist/types/unieditor-angular.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/unieditor-angular.d.ts",
+      "import": "./dist/fesm2022/unieditor-angular.mjs",
+      "default": "./dist/fesm2022/unieditor-angular.mjs"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "ng-packagr -p ng-package.json",
+    "typecheck": "tsc -p tsconfig.lib.json --noEmit"
+  },
+  "dependencies": {
+    "@tiptap/core": "^3.35.2",
+    "@unieditor/renderer": "workspace:^",
+    "tslib": "^2.8.1"
+  },
+  "peerDependencies": {
+    "@angular/common": ">=17.0.0",
+    "@angular/core": ">=17.0.0",
+    "@angular/forms": ">=17.0.0",
+    "@unieditor/core": "workspace:^",
+    "@unieditor/styles": "workspace:^",
+    "rxjs": "^7.4.0"
+  },
+  "peerDependenciesMeta": {
+    "@unieditor/styles": { "optional": true }
+  },
+  "devDependencies": {
+    "@angular/common": "^21.2.0",
+    "@angular/compiler": "^21.2.0",
+    "@angular/forms": "^21.2.0",
+    "@angular/compiler-cli": "^21.2.0",
+    "@angular/core": "^21.2.0",
+    "ng-packagr": "^21.2.7",
+    "rxjs": "^7.8.2",
+    "typescript": "^5.9.3",
+    "zone.js": "^0.16.0"
+  },
+  "publishConfig": { "access": "public" }
+}
